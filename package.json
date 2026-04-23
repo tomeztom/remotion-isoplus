@@ -1,0 +1,21 @@
+{
+  "name": "isoplus-reel",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx remotion studio",
+    "render": "npx remotion render IsoReelComposition out/isoplus-reel.mp4",
+    "build": "npx remotion render IsoReelComposition out/isoplus-reel.mp4 --codec=h264"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@remotion/cli": "4.0.448",
+    "react": "19.2.5",
+    "react-dom": "19.2.5",
+    "remotion": "4.0.448",
+    "typescript": "6.0.2"
+  }
+}

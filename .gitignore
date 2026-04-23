@@ -1,0 +1,11 @@
+node_modules/
+out/
+.DS_Store
+*.log
+public/hero-video.mp4
+public/hero-video-1080p.mp4
+public/hero-video-final.mp4
+public/scroll-video-website.mp4
+public/scroll-video-website-30fps.mp4
+public/scroll_frames/
+out/
